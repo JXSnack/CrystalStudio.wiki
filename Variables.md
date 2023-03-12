@@ -13,4 +13,4 @@ Creating variables is pretty easy. In your `script.json` you can see `global_var
 Reading variables is actually easier than u think!\
 If you want to see your variable in your game, you can (we will use "foo" as variable example) just do `{@foo}` (this works everywhere in the editor!).
 
-You want to add and subtract from your variables? Read [functions](https://github.com/JXSnack/CrystalStudio/wiki/Functions)
+You want to add and subtract from your variables? Check out [functions](https://github.com/JXSnack/CrystalStudio/wiki/Functions) and [doable](https://github.com/JXSnack/CrystalStudio/wiki/Doable)
