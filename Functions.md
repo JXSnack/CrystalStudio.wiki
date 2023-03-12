@@ -30,3 +30,5 @@ Once you have your function, you probably want to do something with it. You can 
 ## Executing functions
 Executing functions is super easy. Just click on a button, then in `Button action` select `Script`, and then in `Script function` select the function that you want to execute. In our case it is `add_to_foo`.\
 ![select script and add to foo](https://i.imgur.com/5ROqMku.png)
+
+You want to check if a variable has a specific value? Read [checks](https://github.com/JXSnack/CrystalStudio/wiki/Checks)
