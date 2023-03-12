@@ -1,0 +1,1 @@
+Support, issues or feature requests? Click [here](https://github.com/JXSnack/CrystalStudio/issues)
