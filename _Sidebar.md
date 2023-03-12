@@ -1,5 +1,5 @@
 - [Home](https://github.com/JXSnack/CrystalStudio/wiki)
-- Fix crash when starting CrystalStudio or the Editor (coming soon)
+- [Fix crash when starting CrystalStudio or crashing while in the Editor](https://github.com/JXSnack/CrystalStudio/wiki/FixCrash)
 ## CrystalStudio
 - Settings
   - Custom theme (coming soon)
