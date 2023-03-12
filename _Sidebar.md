@@ -14,7 +14,7 @@
   - Build/play Game (coming soon)
 
 ## CrystalScript
-- Setting up script
+- [Setting up CrystalScript](https://github.com/JXSnack/CrystalScript/setting-up-crystalscript)
 - Variables
 - Functions
 - Checks
