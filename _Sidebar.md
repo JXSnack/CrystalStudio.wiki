@@ -15,6 +15,6 @@
 
 ## CrystalScript
 - [Setting up CrystalScript](https://github.com/JXSnack/CrystalStudio/wiki/Setting-up-CrystalScript)
-- Variables
-- Functions
-- Checks
+- [Variables](https://github.com/JXSnack/CrystalStudio/wiki/Variables)
+- [Functions](https://github.com/JXSnack/CrystalStudio/wiki/Functions)
+- [Checks](https://github.com/JXSnack/CrystalStudio/wiki/Checks)
