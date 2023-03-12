@@ -13,7 +13,7 @@
 
 ## Add (math)
 > Supported in builders: JavaScript/Web application\
-> Argument ids supporting variables: 1 (has to be a variable)\
+> Argument ids supporting variables: 1 (has to be a variable), 2\
 > Description: /
 
 **Examples**
@@ -24,13 +24,35 @@
 
 ## Remove (subtract/math)
 > Supported in builders: JavaScript/Web application\
-> Argument ids supporting variables: 1 (has to be a variable)\
+> Argument ids supporting variables: 1 (has to be a variable), 2\
 > Description: /
 
 **Examples**
 ```json
 ["remove", "foo", 22]
 ["remove", "foo", "blob"]
+```
+
+## Multiply (math)
+> Supported in builders: JavaScript/Web application\
+> Argument ids supporting variables: 1 (has to be a variable), 2\
+> Description: /
+
+**Examples**
+```json
+["multiply", "foo", 22]
+["multiply", "foo", "blob"]
+```
+
+## Divide (math)
+> Supported in builders: JavaScript/Web application\
+> Argument ids supporting variables: 1 (has to be a variable), 2\
+> Description: /
+
+**Examples**
+```json
+["divide", "foo", 22]
+["divide", "foo", "blob"]
 ```
 
 ## Function
