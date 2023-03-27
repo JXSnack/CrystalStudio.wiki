@@ -1,0 +1,1 @@
+Currently no tutorial. Please *always* report this issue [here](https://github.com/JXSnack/CrystalStudio/issues)
