@@ -21,7 +21,7 @@ Once you have your function, you probably want to do something with it. You can 
 	},
 	"functions": {
 		"add_to_foo": [
-			["add", 2, "foo"],
+			["add", "foo", 2],
 			["scene", "foo"]
 		]
 	},
