@@ -3,7 +3,7 @@
 
 ## Switch scene
 > Supported in builders: JavaScript/Web application\
-> Argument ids supporting variables: 1
+> Argument ids supporting variables: 1\
 > Description: Switch from scene to scene
 
 **Example**
