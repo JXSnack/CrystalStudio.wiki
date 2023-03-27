@@ -18,4 +18,5 @@
 - [Variables](https://github.com/JXSnack/CrystalStudio/wiki/Variables)
 - [Functions](https://github.com/JXSnack/CrystalStudio/wiki/Functions)
 - [Checks](https://github.com/JXSnack/CrystalStudio/wiki/Checks)
+- [If statements](https://github.com/JXSnack/CrystalStudio/wiki/If-Statements)
 - [Doable](https://github.com/JXSnack/CrystalStudio/wiki/Doable)
