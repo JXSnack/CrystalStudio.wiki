@@ -64,3 +64,12 @@
 ```json
 ["function", "add_to_foo"]
 ```
+
+## Log
+> Supported in builders: JavaScript/Web application\
+> Argument ids supporting variables: none\
+> Description: Log something (mostly used for debugging)
+
+**Example**
+```json
+["log", "Hello! Variables are {@foo} times cooler than anything."]
