@@ -30,6 +30,25 @@ Once you have your function, you probably want to do something with it. You can 
 		}
 	},
 ```
+## Arguments in functions
+Having arguments in functions is sometimes really needed. Imagine a lose function, but you can't set a reason why someone lost! That would be bad. That's why we added arguments! Arguments must always start with a capital letter and can't contain spaces. Calling an argument is simple! When in a string input, always use `{arg:<YourArgNameHere>}` and when in any other input just hope for the best and write the argument name.
+
+### Example
+```json
+{
+	"global_variables": {
+		"foo": 1
+	},
+	"functions": {
+		"add_to_foo": {
+			"args": {"AddAmount": 1},
+			"execute": [
+				["add", "foo", "AddAmount"],
+				["scene", "foo"]
+			]
+		}
+	},
+```
 
 ## Executing functions
 Executing functions is super easy. Just click on a button, then in `Button action` select `Script`, and then in `Script function` select the function that you want to execute. In our case it is `add_to_foo`.\
