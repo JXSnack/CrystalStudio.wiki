@@ -4,9 +4,10 @@ When you're in the `script.json` file, you can see a `functions` area. In that a
 ### Example
 ```json
 "functions": {
-	"foo": [
-		
-	]
+	"add_to_foo": {
+		"args": {},
+		"execute": []
+	}
 },
 ```
 
@@ -17,13 +18,16 @@ Once you have your function, you probably want to do something with it. You can 
 ```json
 {
 	"global_variables": {
-		"foo": 1,
+		"foo": 1
 	},
 	"functions": {
-		"add_to_foo": [
-			["add", "foo", 2],
-			["scene", "foo"]
-		]
+		"add_to_foo": {
+			"args": {},
+			"execute": [
+				["add", "foo", 2],
+				["scene", "foo"]
+			]
+		}
 	},
 ```
 
