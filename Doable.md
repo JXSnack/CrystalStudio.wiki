@@ -66,6 +66,7 @@ Add a number:
 Add a number from a variable:
 ```json
 ["add", "foo", "blob"]
+```
 Add a number from a function argument:
 ```json
 ["add", "foo", "AddAmount"]
