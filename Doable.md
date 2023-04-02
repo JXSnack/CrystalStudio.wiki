@@ -59,12 +59,18 @@ Set new number:
 ```
 
 **Examples**
+Add a number:
 ```json
 ["add", "foo", 40]
+```
+Add a number from a variable:
+```json
 ["add", "foo", "blob"]
+Add a number from a function argument:
+```json
 ["add", "foo", "AddAmount"]
 ```
-You **cannot** add strings here. Only numeric variables to numeric variables or arguments!
+You **cannot** add strings here. Only numeric variables to numeric variables or numeric arguments!
 
 ## Remove (subtract/math)
 > Supported in builders: JavaScript/Web application\
@@ -79,9 +85,16 @@ You **cannot** add strings here. Only numeric variables to numeric variables or 
 ```
 
 **Examples**
+Remove from number:
 ```json
 ["remove", "foo", 40]
+```
+Remove from numeric variable:
+```json
 ["remove", "foo", "blob"]
+```
+Remove from a numeric function argument:
+```json
 ["remove", "foo", "AddAmount"]
 ```
 
@@ -98,9 +111,16 @@ You **cannot** add strings here. Only numeric variables to numeric variables or 
 ```
 
 **Examples**
+Multiply a number:
 ```json
 ["multiply", "foo", 40]
+```
+Multiply a numeric variable:
+```json
 ["multiply", "foo", "blob"]
+```
+Multiply a numeric function argument:
+```json
 ["multiply", "foo", "AddAmount"]
 ```
 
@@ -117,9 +137,15 @@ You **cannot** add strings here. Only numeric variables to numeric variables or 
 ```
 
 **Examples**
+Divide from a number:
 ```json
 ["divide", "foo", 40]
+```
+Divide form a numeric variable:
+```json
 ["divide", "foo", "blob"]
+```
+Divide from a numeric function argument:
 ["divide", "foo", "AddAmount"]
 ```
 
