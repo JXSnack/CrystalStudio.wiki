@@ -13,7 +13,7 @@ When you're in the `script.json` file, you can see a `checks` area. In that area
 	}
 }
 ```
-In `condition` you can set a condition. In `execute` you can do anything that is in [doable](https://github.com/JXSnack/CrystalStudio/wiki/Doable). In our next example, we will check if variable "foo" has the value of 6, and we will execute going to scene 4. Of course you can put as many executes there as you want. We advise activating a [function](https://github.com/JXSnack/CrystalStudio/wiki/Functions), if it isn't just one thing that you want to do. **In any condition: if you want to use variables, put a `v:` infront of the variable!**
+In `condition` you can set a condition. In `execute` you can do anything that is in [doable](https://github.com/JXSnack/CrystalStudio/wiki/Doable). In our next example, we will check if variable "foo" has the value of 6, and we will execute going to scene 4. Of course you can put as many executes there as you want. We advise activating a [function](https://github.com/JXSnack/CrystalStudio/wiki/Functions), if it isn't just one thing that you want to do. **If you want to use variables in if statements or checks, put a `v:` infront of the variable!**
 
 ### Example
 ```json
