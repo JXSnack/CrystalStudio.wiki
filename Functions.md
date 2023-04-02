@@ -50,8 +50,12 @@ Having arguments in functions is sometimes really needed. Imagine a lose functio
 	},
 ```
 
+Changing the arguments is also really easy. Click on a button where you want to execute the function and click on `Function arguments` and then change the argument that you want to change.\
+![change arguments](https://i.imgur.com/1HwGiRR.png)
+![change args](https://i.imgur.com/xsYKho0.png)
+
 ## Executing functions
 Executing functions is super easy. Just click on a button, then in `Button action` select `Script`, and then in `Script function` select the function that you want to execute. In our case it is `add_to_foo`.\
-![select script and add to foo](https://i.imgur.com/5ROqMku.png)
+![select script and add to foo](https://i.imgur.com/QJNVlnc.png)
 
 You want to check if a variable has a specific value? Read [checks](https://github.com/JXSnack/CrystalStudio/wiki/Checks)
