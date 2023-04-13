@@ -48,12 +48,12 @@ You can change:
 ## Examples
 In this example, we will change the button text of the first element (we start counting at 0, so it's element 0) to update the amount of foo that the person has.
 ```json
-["get", 0, 0, "text", "Click me to add more foo. Current amount of foo: {@foo}, adds: {arg:AddAmount}"]
+["change", 0, 0, "text", "Click me to add more foo. Current amount of foo: {@foo}, adds: {arg:AddAmount}"]
 ```
 
 Now another common example: changing the scene title of the first scene (scene 0)!
 ```json
-["get", 0, "title", "text", "{@player_name} has {@foo} foo!"]
+["change", 0, "title", "text", "{@player_name} has {@foo} foo!"]
 ```
 
 ## Why?
